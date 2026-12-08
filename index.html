@@ -497,7 +497,7 @@
     
     function updateVal() {
         let p = parseInt(document.getElementById('paid').value) || 0;
-        let v = (p==20)?5000:(p==40)?10000:(p==99)?100000:(p==200)?200000:(p==300)?500000:(p==500)?1000000:p*100;
+        let v = (p==10)?1000:(p==40)?10000:(p==99)?100000:(p==200)?200000:(p==300)?500000:(p==500)?1000000:p*100;
         document.getElementById('creditTxt').innerText = v.toLocaleString() + " Flash USDT";
     }
     
